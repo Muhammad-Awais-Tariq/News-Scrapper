@@ -94,11 +94,10 @@ def main():
              break
         print(f"No of news is greater then avaliables news the currently avaliables news are : {len(tech_news)}")
 
-    for _ in range(no_of_news):
-        for news in tech_news:
-            print(news["Heading"])
-            print(news["link"])
-            print(" ")
+    for news in tech_news[:no_of_news]:
+        print(news["Heading"])
+        print(news["link"])
+        print(" ")
 
 if __name__ == "__main__":
      main()
